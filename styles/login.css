@@ -1,0 +1,42 @@
+/* login.css */
+body {background-color:#222;}
+#wrap {
+    border:1px solid aqua;
+    width:420px;
+    padding:100px 0 0;
+    margin:0 auto;
+}
+#wrap main {}
+/* -----------------------로고, 텝메뉴 */
+#wrap main h1 {
+    width:140px; 
+    margin:0 auto;
+}
+#wrap main h1 img {width:100%;}
+#wrap main .tab_menu {
+    display:flex;
+    flex-flow:row nowrap;
+    justify-content:center;
+    gap: 60px;
+    margin:64px 0 44px;
+}
+#wrap main .tab_menu * {color:#fff;}
+#wrap main .tab_menu .active {
+    border-bottom:2px solid #1ED760;
+    padding-bottom:8px;
+}
+#wrap main .tab_menu .sign_in {}
+#wrap main .tab_menu .sign_up {}
+/* -------------------------------로그인 양식 */
+form {}
+form .id_pw_g {}
+form .id_pw_g #user_id {}
+form .id_pw_g #user_id::placeholder {}
+form .id_pw_g #user_pw {}
+form .id_pw_g #user_pw::placeholder {}
+form .login_y_g {}
+form .login_y_g button {}
+form .btn_search_g {}
+form .btn_search_g #login_btn {}
+form .btn_search_g .search_pw {}
+

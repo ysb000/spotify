@@ -1,0 +1,23 @@
+/* index.css */
+header {
+    background-color:#111;
+    height:80px;
+    display:flex; /* h1, form, div.snb 명령*/
+    flex-flow:row nowrap; /* 수평 줄바꿈x */
+    justify-content:space-between; /* 메인축 수평방향 양쪽끝 */
+    align-items: center; /* 교차축 수직방향 중앙 */
+    padding:0 20px; /* 좌우 여백 */
+}
+header * {color:#fff;}
+header h1 {width:32px;} /* 로고 크기 */
+/*a가 부모이지만 블록으로 바꾸는 작업이 필요하기 때문에 h1에 작성*/
+header h1 a img {width:100%;} /* 이미지는 부모따라가라 */
+form{
+    display:flex;
+    flex-flow:row nowrap;
+}
+header .snb {
+    display:flex;
+    flex-flow:row nowrap;
+    gap:20px
+}
