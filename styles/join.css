@@ -23,9 +23,77 @@ body {background-color:#222;}
 #wrap main .tab_menu * {color:#fff;}
 #wrap main .tab_menu .sign_in{}
 #wrap main .tab_menu .active{
-    border-bottom:2px solid #1ED760;
-    padding-bottom: 8px;
+/*     border-bottom:2px solid #1ED760; */
 }
-#wrap main .tab_menu .sign_up{}
-/* -------------------------------로그인 양식 */
-
+#wrap main .tab_menu .sign_up{position:relative;}
+#wrap main .tab_menu .active::after {
+    content:''; display:block;
+    width:80%; height:2px;
+    background:linear-gradient(90deg, transparent, #1ED760, transparent);
+    position:absolute;
+    left:0; bottom:-8px;
+}
+#wrap main .tab_menu .active::before {
+    content:''; display:block;
+    width:100%; height:50%;
+    background-color: rgba(255, 255, 0, 0.5);
+    position:absolute;
+    right:0;bottom:0; z-index:-1;
+}
+/* -------------------------------가입 양식 */
+#wrap main form[name^=join] {
+    background-color: purple;
+}
+/* 이메일 주소 입력 */
+#wrap main form[name^=join] * {color:#fff;}
+#wrap main form[name^=join] h2 {font-size:0.875em;}
+#wrap main form[name^=join] .email_join p #user_email{
+    width:420px; height:46px;
+    border-radius:5px;
+    border:2px solid #fff;
+    background-color:transparent;
+    padding:0 15px;
+    margin:14px 0;
+}
+#wrap main form[name^=join] .email_join p #user_email::placeholder{
+    color: #aaa;
+    font-size:0.875em;
+}
+#wrap main form[name^=join] .email_join p #email_next_btn {
+    width:420px; height:46px;
+    border-radius:23px;
+    background-color:#1ED760;
+    color:#000;
+}
+/* -------------------------구글, 애플 가입하기 */
+#wrap main form[name^=join] .or_join p {
+    text-align: center;
+    font-size:0.75em;
+    margin:14px 0; 
+}
+#wrap main form[name^=join] .or_join a {
+    background-repeat:no-repeat;
+    background-position:5% center;
+    border-radius:23px;
+    border:1px solid #fff;
+    display:block; line-height:46px;
+    text-align:center;
+    margin-bottom:16px;
+}
+#wrap main form[name^=join] .or_join .google {
+    background-image:url(../images/google_logo.svg);
+}
+#wrap main form[name^=join] .or_join .apple {
+    background-image:url(../images/apple_logo.svg);
+}
+/* -------------------로그인하러가기 */
+#wrap main > * {color:#fff;}
+#wrap main > p {
+    font-size:0.75em;
+    text-align:center;
+    margin-bottom: 14px;
+}
+#wrap main > a {
+    display:block;
+    text-align:center;
+}
