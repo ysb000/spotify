@@ -79,3 +79,25 @@ body {background-color:#222;}
     font-size:0.75em;
     color:#fff;
 }
+/* 로그인 상태 유지 디자인 */
+#wrap main form[name^=login] .login_y_g {
+    background-color: purple;
+    display:flex;
+    flex-flow:row nowrap !important; /* !important 강제 우선순위를 바꿔주는 값 */
+}
+#wrap main form[name^=login] .login_y_g #login_state_y{
+    /* check_box */
+    /* input:checkbox와  radio, select, option은 css 디자인 불가능 */
+    /* 다양한 디자인을 하기 위해서는 배경이미지로 대체해서 보여줘야함 */
+    display:none;
+}
+/* 체크박스의 상태가 체크되면 옆(형제) 라벨의 배경이미지를 on 상태로 변경 */
+#wrap main form[name^=login] .login_y_g #login_state_y:checked + label {
+    background-image:url(../images/check_on.svg);
+}
+#wrap main form[name^=login] .login_y_g label{
+    color:#fff;
+    background-image:url(../images/check_off.svg);
+    background-repeat: no-repeat;
+    padding-left:20px;
+}
